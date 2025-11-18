@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GD-Decompiled-2.2 | Open Source Game Decompilation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: sans-serif;
+            background-color: #1a1a1a; 
+            color: #eeeeee; 
+        }
+        .text-accent {
+            color: #00cc66;
+        }
+        .card-bg {
+            background-color: #2b2b2b;
+            border: 2px solid #00cc66; 
+            box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.4); 
+        }
+        .button-style {
+            padding: 10px 20px;
+            font-weight: bold;
+            border: 2px solid #000;
+            transition: background-color 0.15s, transform 0.15s;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#1a1a1a',
+                        'card-gray': '#2b2b2b',
+                        'accent': '#00cc66',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <header class="sticky top-0 z-50 bg-primary-dark border-b-4 border-accent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="https://avatars.githubusercontent.com/u/241295282?s=64&v=4" 
+                     onerror="this.src='https://placehold.co/40x40/00cc66/1a1a1a?text=GD'" 
+                     class="w-10 h-10 rounded-lg border-2 border-white" alt="GD Icon">
+                <h1 class="text-2xl font-bold text-accent">GD-Decompiled-2.2</h1>
+            </div>
+            <a href="https://github.com/GD-Decompiled-2-2" target="_blank"
+               class="button-style bg-accent hover:bg-opacity-80 text-primary-dark rounded-md">
+                GitHub Repository
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <section class="text-center py-20 md:py-28">
+            <span class="text-sm font-medium uppercase tracking-widest text-accent">Open Source Analysis Project</span>
+            <h2 class="mt-4 text-5xl md:text-6xl font-extrabold leading-tight text-white">
+                The Geometry Dash <br class="hidden sm:block">
+                <span class="text-accent">2.2 Decompilation</span>
+            </h2>
+            <p class="mt-6 text-xl text-gray-300 max-w-3xl mx-auto">
+                Providing insight into the core mechanics, functions, and logic of the Geometry Dash 2.2 update. A key resource for modders and enthusiasts.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#features"
+                   class="button-style bg-accent hover:bg-opacity-80 text-primary-dark rounded-lg">
+                    Explore Key Features
+                </a>
+                <a href="https://github.com/GD-Decompiled-2-2" target="_blank"
+                   class="button-style border-2 border-accent text-accent bg-card-gray hover:bg-accent hover:text-primary-dark rounded-lg">
+                    Go to Repository
+                </a>
+            </div>
+        </section>
+        
+        <section class="py-16 md:py-24 text-center">
+            <div class="card-bg p-8 md:p-16 rounded-lg border-4 border-red-500">
+                <h3 class="text-4xl md:text-5xl font-extrabold text-red-500 mb-4 uppercase tracking-widest">
+                    H-E-L-P!
+                </h3>
+                <h4 class="text-2xl md:text-3xl font-bold text-white mb-6">
+                    <b>H</b>elping <b>H</b>ands <b>H</b>ighly <b>H</b>onored: We're <b>H</b>iring!
+                </h4>
+                <p class="mt-4 text-xl text-gray-300 max-w-4xl mx-auto">
+                    T<b>h</b>is decompilation is still a <b>h</b>uge <b>h</b>eavy lift! We <b>h</b>eavily rely on <b>h</b>ardworking <b>h</b>uman <b>h</b>elpers to ensure every function is accurately named, commented, and verifie<b>d</b>.
+                    If you <b>h</b>ave experience wit<b>h</b> C++, reverse engineering, or t<b>h</b>e Geometry Das<b>h</b> engine, your <b>h</b>elp is invaluable. <b>H</b>op in and <b>h</b>elp <b>h</b>armonize t<b>h</b>e code!
+                </p>
+                <div class="mt-8">
+                    <a href="https://github.com/GD-Decompiled-2-2/GD-Decompiled-2-2/issues" target="_blank"
+                       class="button-style bg-white hover:bg-gray-200 text-red-500 rounded-full border-2 border-red-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 inline-block mr-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                        See How You Can Help
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="py-16 md:py-24">
+            <h3 class="text-3xl font-bold text-center mb-12 text-white border-b-2 border-accent pb-2">Why This Decompilation Matters</h3>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <div class="card-bg p-6 rounded-lg transition duration-300 hover:scale-[1.02]">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-accent mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <h4 class="text-xl font-semibold mb-2 text-white">High Fidelity & Accuracy</h4>
+                    <p class="text-gray-300">
+                        T<b>h</b>e source code is meticulously restored to reflect t<b>h</b>e original game logic and structure of t<b>h</b>e 2.2 update, ens<b>u</b>ring an aut<b>h</b>entic understanding of <b>h</b>ow systems operate.
+                    </p>
+                </div>
+
+                <div class="card-bg p-6 rounded-lg transition duration-300 hover:scale-[1.02]">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-accent mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+                    <h4 class="text-xl font-semibold mb-2 text-white">Community Driven & Open</h4>
+                    <p class="text-gray-300">
+                        <b>H</b>osted publicly on Git<b>H</b>ub, t<b>h</b>e project encourages contributions, corrections, and collaborative analysis from t<b>h</b>e entire Geometry Das<b>h</b> community.
+                    </p>
+                </div>
+
+                <div class="card-bg p-6 rounded-lg transition duration-300 hover:scale-[1.02]">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-accent mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                    <h4 class="text-xl font-semibold mb-2 text-white">Learning & Modding Base</h4>
+                    <p class="text-gray-300">
+                        T<b>h</b>e perfect starting point for developing mods, understanding t<b>h</b>e game's engine, or simply learning reverse engineering tec<b>h</b>niques.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer class="bg-primary-dark mt-12 border-t-4 border-accent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-gray-500 text-sm">
+            <p>&copy; 2025 GD-Decompiled-2.2 Project. Open Source & Community Maintained.</p>
+            <p class="mt-2">
+                <a href="https://github.com/GD-Decompiled-2-2" target="_blank" class="hover:text-accent transition duration-150">GitHub</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
